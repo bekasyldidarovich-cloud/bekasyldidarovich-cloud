@@ -1,12 +1,12 @@
 <div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="hero-light.svg"><img src="hero-dark.svg" width="100%" alt="Bekasyl Didarovich — Junior Backend Developer. Open to internship. Kazakhstan" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="hero-light.svg"><img src="hero-dark.svg" width="100%" alt="Bekasyl Didarovich — Junior Backend Developer. Open to internship. Taraz" /></picture>
 </div>
 
 <br>
 
 ### <picture><source media="(prefers-color-scheme: light)" srcset="icon-user-light.svg"><img src="icon-user-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;About me
 
-I'm a **Junior Backend Developer** from Kazakhstan looking for my first **IT internship**.
+I'm a **Junior Backend Developer** from Taraz looking for my first **IT internship**.
 I build server-side applications with **Node.js, Express.js and TypeScript**, design relational databases in **PostgreSQL** and manage them with **pgAdmin 4**. I like turning an idea into a working REST API: from the database schema to the endpoints.
 
 - ⚙️ Build REST APIs with Node.js and Express.js: routing, middleware, validation, error handling
