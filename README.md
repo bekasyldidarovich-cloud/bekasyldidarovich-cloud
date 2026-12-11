@@ -43,9 +43,9 @@ I build server-side applications with **Node.js, Express.js and TypeScript**, de
 
 ### <picture><source media="(prefers-color-scheme: light)" srcset="icon-chat-light.svg"><img src="icon-chat-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Let's connect
 
-<a href="https://t.me/your_telegram"><picture><source media="(prefers-color-scheme: light)" srcset="telegram-light.svg"><img src="telegram-dark.svg" width="100%" alt="Telegram @bekasylpanarbek" /></picture></a>
+<a href="https://t.me/bekasylpanarbek"><picture><source media="(prefers-color-scheme: light)" srcset="telegram-light.svg"><img src="telegram-dark.svg" width="100%" alt="Telegram @bekasylpanarbek" /></picture></a>
 
-<a href="mailto:your.email@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="email-light.svg"><img src="email-dark.svg" width="100%" alt="bekasyldidarovich@gmail.com" /></picture></a>
+<a href="mailto:bekasyldidarovich@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="email-light.svg"><img src="email-dark.svg" width="100%" alt="bekasyldidarovich@gmail.com" /></picture></a>
 
 <p align="center"><sub>Open to internship opportunities · Backend / Node.js</sub></p>
 
