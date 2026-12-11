@@ -1,97 +1,36 @@
 <div align="center">
-
-<img src="terminal.svg" width="100%" alt="Bekasyl Didarovich — Junior Backend Developer. Node.js, Express, TypeScript, PostgreSQL, Prisma, Docker. Open to backend internship. Taraz, Kazakhstan" />
-
-<br/>
-
-<a href="mailto:bekasyldidarovich@gmail.com"><img src="https://img.shields.io/badge/email-bekasyldidarovich%40gmail.com-0b0f14?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=141a22" alt="Email" /></a>
-<a href="https://t.me/bekasylpanarbek"><img src="https://img.shields.io/badge/telegram-%40bekasylpanarbek-0b0f14?style=for-the-badge&logo=telegram&logoColor=26A5E4&labelColor=141a22" alt="Telegram" /></a>
-<a href="https://github.com/bekasyldidarovich-cloud?tab=repositories"><img src="https://img.shields.io/badge/repos-all%20projects-0b0f14?style=for-the-badge&logo=github&logoColor=white&labelColor=141a22" alt="Repositories" /></a>
-
+  <img src="assets/space-banner.png" alt="Space Explorer — Backend Developer" width="100%" />
 </div>
 
-<br/>
+<h2 align="center">🚀 MISSION CONTROL</h2>
 
-## `❯ whoami`
-
-Third-year **Information Technology** student at **Jambyl Innovative Higher College**, focused on backend development.
-
-I work with **Node.js, Express.js and TypeScript**, build REST APIs, and use **PostgreSQL and Prisma** to work with relational data. Right now I'm improving my skills in API security, validation, database design and containerized development with Docker.
-
-I enjoy understanding how things work behind the scenes — from authentication and database queries to how an application runs in a container.
-
-<br/>
-
-## `❯ ls ./tech-stack`
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,postgres,prisma,docker,git,github,vscode&theme=dark" alt="JavaScript, TypeScript, Node.js, Express, PostgreSQL, Prisma, Docker, Git, GitHub, VS Code" />
+<p align="center">
+  Backend Developer focused on building reliable server-side applications and APIs.
 </p>
 
-```yaml
-languages:   [JavaScript, TypeScript, SQL]
-backend:     [Node.js, Express.js, REST API]
-databases:   [PostgreSQL, Prisma ORM]
-security:    [JWT, bcrypt, Zod, Helmet]
-dev_tools:   [Docker, Docker Compose, Git, GitHub, VS Code]
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-<br/>
+---
 
-## `❯ ls ~/projects`
+## 🪐 PROJECTS IN ORBIT
 
-<table>
-  <tr>
-    <td valign="top">
-      <code>01</code> &nbsp;<b><a href="https://github.com/bekasyldidarovich-cloud/register-login">register-login</a></b> &nbsp;·&nbsp; <i>Backend authentication API</i> &nbsp;<code>★ featured</code>
-      <br/><br/>
-      A structured authentication flow that protects user data.
-      <ul>
-        <li>REST API built with <b>Node.js, Express 5 and TypeScript</b></li>
-        <li>User registration and login with <b>bcrypt</b> password hashing</li>
-        <li><b>JWT</b> authentication and a protected profile endpoint</li>
-        <li><b>PostgreSQL + Prisma</b> for database access</li>
-        <li>Input validation with <b>Zod</b>, security headers with <b>Helmet</b></li>
-        <li><b>Docker</b> and Docker Compose for containerized development</li>
-      </ul>
-      <code>Node.js</code> <code>Express</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>JWT</code> <code>Docker</code>
-    </td>
-  </tr>
-</table>
+| Project | Description |
+|:--|:--|
+| **Telegram Clone** | A messaging app clone. |
+| **QazPay Bank** | A Kazakhstan-inspired banking app project. |
+| **Duel App** | A student learning app built around flashcard duels. |
 
-<sub>More web projects are on the way — see <a href="https://github.com/bekasyldidarovich-cloud?tab=repositories">all repositories</a>.</sub>
+---
 
-<br/>
+<p align="center">
+  <sub>BUILD · DEPLOY · IMPROVE</sub>
+</p>
 
-## `❯ cat education.txt`
-
-```text
-Jambyl Innovative Higher College — Taraz, Kazakhstan
-Information Technology · 3rd year · in progress
-```
-
-<br/>
-
-## `❯ cat currently-learning.md`
-
-- [ ] Writing maintainable, well-structured TypeScript
-- [ ] Backend architecture and REST API design
-- [ ] PostgreSQL queries, relations and database modeling
-- [ ] Docker workflows and containerization
-- [ ] Authentication, authorization and API security
-
-<br/>
-
-## `❯ ./contact.sh`
-
-Interested in **backend internships**, collaborative projects and opportunities to learn from experienced developers.
-
-```bash
-email     →  bekasyldidarovich@gmail.com
-telegram  →  @bekasylpanarbek
-github    →  github.com/bekasyldidarovich-cloud
-```
-
-<br/>
-
-<img src="terminal-footer.svg" width="100%" alt="git commit -m 'building step by step, learning by shipping'" />
+<!-- Add future projects as new rows in the PROJECTS IN ORBIT table. -->
