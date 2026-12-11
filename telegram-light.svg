@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64">
-<title>Telegram @your_telegram</title>
+<title>Telegram @bekasylpanarbek</title>
 <style>
 .sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
@@ -13,6 +13,6 @@
 <rect x=".5" y=".5" width="879" height="63" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <g transform="translate(8 1)"><path d="M18 33l22-9-4 20-7-5-4 4v-6l11-10-14 8z" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round"/></g>
 <text class="sans" x="68" y="38" font-size="15" font-weight="600" fill="#1f2328">Telegram</text>
-<text class="mono" x="168" y="38" font-size="14" fill="#59636e">@your_telegram</text>
+<text class="mono" x="168" y="38" font-size="14" fill="#59636e">@bekasylpanarbek</text>
 <text class="sans" x="852" y="38" font-size="18" fill="#0969da" text-anchor="end">→</text>
 </svg>
