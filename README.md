@@ -1,52 +1,48 @@
 <div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="hero-light.svg"><img src="hero-dark.svg" width="100%" alt="Bekasyl Didarovich — Junior Backend Developer. Open to internship. Taraz" /></picture>
+
+# Bekasyl Didarovich
+
+**Junior Backend Developer · Node.js · TypeScript · PostgreSQL**
+
+Taraz, Kazakhstan &nbsp;|&nbsp; [bekasyldidarovich@gmail.com](mailto:bekasyldidarovich@gmail.com) &nbsp;|&nbsp; [Telegram @bekasylpanarbek](https://t.me/bekasylpanarbek) &nbsp;|&nbsp; [GitHub](https://github.com/bekasyldidarovich-cloud)
+
+`Open to backend internship opportunities`
+
 </div>
 
-<br>
+---
 
-### <picture><source media="(prefers-color-scheme: light)" srcset="icon-user-light.svg"><img src="icon-user-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;About me
+## SUMMARY
 
-I'm a **Junior Backend Developer** from Taraz looking for my first **IT internship**.
-I build server-side applications with **Node.js, Express.js and TypeScript**, design relational databases in **PostgreSQL** and manage them with **pgAdmin 4**. I like turning an idea into a working REST API: from the database schema to the endpoints.
+Third-year IT student focused on backend development. Builds REST APIs with Node.js, Express.js and TypeScript and designs relational databases in PostgreSQL. Seeking a backend internship to contribute to real products, work in a team and grow through code review.
 
-- ⚙️ Build REST APIs with Node.js and Express.js: routing, middleware, validation, error handling
-- 🗄️ Design PostgreSQL databases: tables, relations, indexes, SQL queries and joins
-- 🔷 Write type-safe code with TypeScript
-- 🌿 Use Git and GitHub every day: commits, branches, pull requests
+## EDUCATION
 
-<br>
+**JIHC (Jambyl Innovative Higher College)**, Taraz, Kazakhstan &nbsp;—&nbsp; *3rd year, in progress*<br>
+Information Technology
 
-### <picture><source media="(prefers-color-scheme: light)" srcset="icon-stack-light.svg"><img src="icon-stack-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Tech stack
+## TECHNICAL SKILLS
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stack-light.svg"><img src="stack-dark.svg" width="100%" alt="JavaScript, TypeScript, Node.js, Express.js, PostgreSQL, pgAdmin 4, Git, GitHub" /></picture>
+- **Programming:** JavaScript, TypeScript, SQL
+- **Backend:** Node.js, Express.js, REST API
+- **Databases:** PostgreSQL, pgAdmin 4
+- **Tools:** Git, GitHub, VS Code
 
-<table>
-  <tr><td><b>Languages</b></td><td>JavaScript, TypeScript, SQL</td></tr>
-  <tr><td><b>Backend</b></td><td>Node.js, Express.js, REST API</td></tr>
-  <tr><td><b>Database</b></td><td>PostgreSQL, pgAdmin 4</td></tr>
-  <tr><td><b>Tools</b></td><td>Git, GitHub, VS Code</td></tr>
-</table>
+## PROJECTS
 
-<br>
+<!--
+Add 2–3 projects here, most recent first. Template:
 
-### <picture><source media="(prefers-color-scheme: light)" srcset="icon-folder-light.svg"><img src="icon-folder-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Projects
+**Project Name** — [GitHub](https://github.com/bekasyldidarovich-cloud/REPO) &nbsp;·&nbsp; *Node.js, Express.js, PostgreSQL* &nbsp;·&nbsp; *MM/YYYY*
+- Built a REST API with N endpoints for ... (action verb + context)
+- Designed a PostgreSQL schema with N tables and relations for ...
+- Implemented input validation and centralized error handling, which ... (end result)
+-->
 
-| Project | Description | Stack | Link |
-|---|---|---|---|
-| **Project One** | REST API with CRUD operations, validation and error handling | Node.js · Express · PostgreSQL | [Repo](#) |
-| **Project Two** | Short description: what it does and which problem it solves | TypeScript · Express | [Repo](#) |
-| **Project Three** | Short description: what it does and which problem it solves | Node.js · PostgreSQL | [Repo](#) |
+*Coming soon: backend projects on Node.js, Express.js and PostgreSQL.*
 
-<p><a href="https://github.com/bekasyldidarovich-cloud?tab=repositories"><b>All repositories →</b></a></p>
+## LANGUAGES
 
-<br>
-
-### <picture><source media="(prefers-color-scheme: light)" srcset="icon-chat-light.svg"><img src="icon-chat-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Let's connect
-
-<a href="https://t.me/bekasylpanarbek"><picture><source media="(prefers-color-scheme: light)" srcset="telegram-light.svg"><img src="telegram-dark.svg" width="100%" alt="Telegram @bekasylpanarbek" /></picture></a>
-
-<a href="mailto:bekasyldidarovich@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="email-light.svg"><img src="email-dark.svg" width="100%" alt="bekasyldidarovich@gmail.com" /></picture></a>
-
-<p align="center"><sub>Open to internship opportunities · Backend / Node.js</sub></p>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="footer-light.svg"><img src="footer-dark.svg" width="100%" alt="" /></picture>
+- **Kazakh** — Native
+- **Russian** — Fluent
+- **English** — Intermediate (B1)
