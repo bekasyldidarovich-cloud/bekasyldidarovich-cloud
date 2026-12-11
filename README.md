@@ -6,9 +6,7 @@
 
 <h3 align="center">BACKEND DEVELOPER</h3>
 
-<p align="center">
-  Building server-side applications, APIs and digital solutions.
-</p>
+![Space Explorer](./assets/space-banner.png)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
