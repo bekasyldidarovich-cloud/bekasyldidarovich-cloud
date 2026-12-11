@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="328" viewBox="0 0 880 328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
+<title>Bekasyl Didarovich — Junior Backend Developer. Node.js, Express, TypeScript, PostgreSQL, Prisma, Docker. Open to backend internship. Taraz, Kazakhstan</title>
+<style>@keyframes b{0%,49%{opacity:1}50%,100%{opacity:0}}.cur{animation:b 1s step-end infinite}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+<rect x=".5" y=".5" width="879" height="327" rx="12" fill="#0b0f14" stroke="#263040"/>
+<path d="M1 12a11 11 0 0 1 11-11h856a11 11 0 0 1 11 11v26H1z" fill="#141a22"/>
+<path d="M1 38h878" stroke="#263040"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+<text x="440.0" y="25" font-size="12" fill="#6b7785" text-anchor="middle">bekasyl@taraz: ~ — zsh</text>
+<text x="28" y="76" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#3fb950">bekasyl</tspan><tspan fill="#6b7785">@</tspan><tspan fill="#58a6ff">taraz</tspan><tspan fill="#6b7785">:~$ </tspan><set attributeName="opacity" to="1" begin="0.40s" fill="freeze"/></text>
+<clipPath id="c76"><rect x="170.8" y="62" height="22" width="0"><animate attributeName="width" from="0" to="60" begin="0.50s" dur="0.36s" fill="freeze"/></rect></clipPath><text x="170.8" y="76" font-size="14" clip-path="url(#c76)" xml:space="preserve"><tspan fill="#d6dde6">whoami</tspan></text>
+<text font-weight="700" x="28" y="110" font-size="24" opacity="0" xml:space="preserve"><tspan fill="#d6dde6">Bekasyl Didarovich</tspan><set attributeName="opacity" to="1" begin="1.11s" fill="freeze"/></text>
+<text x="28" y="144" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#e3b341">Junior Backend Developer</tspan><tspan fill="#6b7785"> · Information Technology student, 3rd year</tspan><set attributeName="opacity" to="1" begin="1.26s" fill="freeze"/></text>
+<text x="28" y="178" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#3fb950">bekasyl</tspan><tspan fill="#6b7785">@</tspan><tspan fill="#58a6ff">taraz</tspan><tspan fill="#6b7785">:~$ </tspan><set attributeName="opacity" to="1" begin="1.76s" fill="freeze"/></text>
+<clipPath id="c178"><rect x="170.8" y="164" height="22" width="0"><animate attributeName="width" from="0" to="119" begin="1.86s" dur="0.78s" fill="freeze"/></rect></clipPath><text x="170.8" y="178" font-size="14" clip-path="url(#c178)" xml:space="preserve"><tspan fill="#d6dde6">cat stack.txt</tspan></text>
+<text x="28" y="204" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#3fb950">Node.js</tspan><tspan fill="#6b7785">  ·  </tspan><tspan fill="#d6dde6">Express</tspan><tspan fill="#6b7785">  ·  </tspan><tspan fill="#58a6ff">TypeScript</tspan><tspan fill="#6b7785">  ·  </tspan><tspan fill="#58a6ff">PostgreSQL</tspan><tspan fill="#6b7785">  ·  </tspan><tspan fill="#bc8cff">Prisma</tspan><tspan fill="#6b7785">  ·  </tspan><tspan fill="#58a6ff">Docker</tspan><set attributeName="opacity" to="1" begin="2.89s" fill="freeze"/></text>
+<text x="28" y="238" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#3fb950">bekasyl</tspan><tspan fill="#6b7785">@</tspan><tspan fill="#58a6ff">taraz</tspan><tspan fill="#6b7785">:~$ </tspan><set attributeName="opacity" to="1" begin="3.39s" fill="freeze"/></text>
+<clipPath id="c238"><rect x="170.8" y="224" height="22" width="0"><animate attributeName="width" from="0" to="128" begin="3.49s" dur="0.84s" fill="freeze"/></rect></clipPath><text x="170.8" y="238" font-size="14" clip-path="url(#c238)" xml:space="preserve"><tspan fill="#d6dde6">cat status.txt</tspan></text>
+<text x="28" y="264" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#3fb950">● </tspan><tspan fill="#d6dde6">open to backend internship</tspan><tspan fill="#6b7785">   location: </tspan><tspan fill="#d6dde6">Taraz, Kazakhstan</tspan><set attributeName="opacity" to="1" begin="4.58s" fill="freeze"/></text>
+<text x="28" y="298" font-size="14" opacity="0" xml:space="preserve"><tspan fill="#3fb950">bekasyl</tspan><tspan fill="#6b7785">@</tspan><tspan fill="#58a6ff">taraz</tspan><tspan fill="#6b7785">:~$ </tspan><set attributeName="opacity" to="1" begin="5.08s" fill="freeze"/></text>
+<rect class="cur" x="171" y="285" width="9" height="17" fill="#3fb950" opacity="0"><set attributeName="opacity" to="1" begin="5.08s" fill="freeze"/></rect>
+</svg>
