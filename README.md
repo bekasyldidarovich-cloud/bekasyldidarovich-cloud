@@ -34,7 +34,6 @@ backend:     [Node.js, Express.js, REST API]
 databases:   [PostgreSQL, Prisma ORM]
 security:    [JWT, bcrypt, Zod, Helmet]
 dev_tools:   [Docker, Docker Compose, Git, GitHub, VS Code]
-explored:    [Flutter, Dart, Firebase]
 ```
 
 <br/>
@@ -43,7 +42,7 @@ explored:    [Flutter, Dart, Firebase]
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <code>01</code> &nbsp;<b><a href="https://github.com/bekasyldidarovich-cloud/register-login">register-login</a></b> &nbsp;·&nbsp; <i>Backend authentication API</i> &nbsp;<code>★ featured</code>
       <br/><br/>
       A structured authentication flow that protects user data.
@@ -58,32 +57,9 @@ explored:    [Flutter, Dart, Firebase]
       <code>Node.js</code> <code>Express</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>JWT</code> <code>Docker</code>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <code>02</code> &nbsp;<b><a href="https://github.com/bekasyldidarovich-cloud?tab=repositories&q=qazpay">QazPay Bank Demo</a></b>
-      <br/><i>Flutter banking app concept</i>
-      <br/><br/>
-      A multi-screen banking demo inspired by digital banking apps in Kazakhstan.
-      <ul>
-        <li>Registration and login with Firebase Authentication</li>
-        <li>Firebase integration for application data</li>
-        <li>Screens for accounts, cards, payments and transfers</li>
-      </ul>
-      <code>Flutter</code> <code>Dart</code> <code>Firebase</code>
-    </td>
-    <td width="50%" valign="top">
-      <code>03</code> &nbsp;<b><a href="https://github.com/bekasyldidarovich-cloud?tab=repositories&q=telegram">Telegram Clone</a></b>
-      <br/><i>Mobile UI implementation</i>
-      <br/><br/>
-      A Flutter project exploring the layout and navigation patterns of a messaging app.
-      <ul>
-        <li>Flutter-based mobile interface</li>
-        <li>Screen navigation and reusable UI components</li>
-      </ul>
-      <code>Flutter</code> <code>Dart</code>
-    </td>
-  </tr>
 </table>
+
+<sub>More web projects are on the way — see <a href="https://github.com/bekasyldidarovich-cloud?tab=repositories">all repositories</a>.</sub>
 
 <br/>
 
