@@ -1,33 +1,43 @@
 <div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="hero-light.svg"><img src="hero-dark.svg" width="100%" alt="Bekasyl Didarovich — Junior Frontend Developer. Open to internship. Kazakhstan" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="hero-light.svg"><img src="hero-dark.svg" width="100%" alt="Bekasyl Didarovich — Junior Backend Developer. Open to internship. Kazakhstan" /></picture>
 </div>
 
 <br>
 
 ### <picture><source media="(prefers-color-scheme: light)" srcset="icon-user-light.svg"><img src="icon-user-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;About me
 
-Привет! Я начинающий frontend-разработчик из Казахстана. Учусь верстать адаптивные сайты на **HTML, CSS и JavaScript**, а сейчас изучаю **React**. Ищу **стажировку в IT-компании**, где смогу работать в команде, получать код-ревью и расти как разработчик.
+I'm a **Junior Backend Developer** from Kazakhstan looking for my first **IT internship**.
+I build server-side applications with **Node.js, Express.js and TypeScript**, design relational databases in **PostgreSQL** and manage them with **pgAdmin 4**. I like turning an idea into a working REST API: from the database schema to the endpoints.
 
-- 🎓 Учусь: *[название учебного заведения / курса]*
-- 🌱 Сейчас изучаю: React, TypeScript, работу с API
-- 🎯 Цель: стажировка Frontend / Web Developer
-- 🗣 Языки: казахский, русский, английский *[уровень]*
+- ⚙️ Build REST APIs with Node.js and Express.js: routing, middleware, validation, error handling
+- 🗄️ Design PostgreSQL databases: tables, relations, indexes, SQL queries and joins
+- 🔷 Write type-safe code with TypeScript
+- 🌿 Use Git and GitHub every day: commits, branches, pull requests
 
 <br>
 
 ### <picture><source media="(prefers-color-scheme: light)" srcset="icon-stack-light.svg"><img src="icon-stack-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Tech stack
 
-<picture><source media="(prefers-color-scheme: light)" srcset="stack-light.svg"><img src="stack-dark.svg" width="100%" alt="HTML5, CSS3, JavaScript, Git, GitHub, VS Code. Learning: React, TypeScript, Node.js" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="stack-light.svg"><img src="stack-dark.svg" width="100%" alt="JavaScript, TypeScript, Node.js, Express.js, PostgreSQL, pgAdmin 4, Git, GitHub" /></picture>
+
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript, TypeScript, SQL</td></tr>
+  <tr><td><b>Backend</b></td><td>Node.js, Express.js, REST API</td></tr>
+  <tr><td><b>Database</b></td><td>PostgreSQL, pgAdmin 4</td></tr>
+  <tr><td><b>Tools</b></td><td>Git, GitHub, VS Code</td></tr>
+</table>
 
 <br>
 
 ### <picture><source media="(prefers-color-scheme: light)" srcset="icon-folder-light.svg"><img src="icon-folder-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Projects
 
-| Проект | Описание | Стек | Ссылки |
+| Project | Description | Stack | Link |
 |---|---|---|---|
-| **Project One** | Адаптивный лендинг: сетка, формы, мобильная версия | HTML · CSS | [Код](https://github.com/bekasyldidarovich-cloud/demo-1) · [Демо](https://bekasyldidarovich-cloud.github.io/demo-1/) |
-| **Project Two** | *Краткое описание: что делает и какую задачу решает* | HTML · CSS · JS | [Код](#) · [Демо](#) |
-| **Project Three** | *Например: To-Do / погода через API / игра на JS* | JavaScript | [Код](#) · [Демо](#) |
+| **Project One** | REST API with CRUD operations, validation and error handling | Node.js · Express · PostgreSQL | [Repo](#) |
+| **Project Two** | Short description: what it does and which problem it solves | TypeScript · Express | [Repo](#) |
+| **Project Three** | Short description: what it does and which problem it solves | Node.js · PostgreSQL | [Repo](#) |
+
+<p><a href="https://github.com/bekasyldidarovich-cloud?tab=repositories"><b>All repositories →</b></a></p>
 
 <br>
 
@@ -37,6 +47,6 @@
 
 <a href="mailto:your.email@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="email-light.svg"><img src="email-dark.svg" width="100%" alt="Email your.email@gmail.com" /></picture></a>
 
-<br><br>
+<p align="center"><sub>Open to internship opportunities · Backend / Node.js</sub></p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="footer-light.svg"><img src="footer-dark.svg" width="100%" alt="" /></picture>
