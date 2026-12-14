@@ -1,30 +1,63 @@
-# 🚀 SPACE EXPLORER
+<div align="center">
 
-### BACKEND DEVELOPER
+<img src="mono-hero.svg" width="100%" alt="Backend Developer — Bekasyl Didarovich, Taraz, Kazakhstan. Open to internship." />
 
-Building server-side applications, APIs and digital solutions.
+[**EMAIL ↗**](mailto:bekasyldidarovich@gmail.com) &nbsp;·&nbsp; [**TELEGRAM ↗**](https://t.me/bekasylpanarbek) &nbsp;·&nbsp; [**GITHUB ↗**](https://github.com/bekasyldidarovich-cloud?tab=repositories)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<a href="https://github.com/bekasyldidarovich-cloud/register-login"><img src="mono-featured.svg" width="100%" alt="Featured project: register-login, a Node.js, Express, TypeScript, PostgreSQL authentication API" /></a>
 
----
+</div>
 
-## 🪐 PROJECTS IN ORBIT
+## WHY AND HOW?
 
-| Project | Description |
-|---|---|
-| 📡 **Telegram Clone** | Messaging application |
-| 💳 **QazPay Bank** | Banking application |
-| 🎮 **Duel App** | Flashcard learning platform |
+I'm passionate about backend work: the part of an app users never see but always rely on. I enjoy following a request from the login form to the SQL query to the container it runs in, and building it so that it is clear, secure and easy to maintain.
 
----
+<div align="center"><img src="mono-stats.svg" width="100%" alt="90 plus repositories, 7 core technologies, 3rd year of study, 3 languages" /></div>
 
-### 🌌 THE JOURNEY CONTINUES
+## SUMMARY
 
-**BUILD · DEPLOY · IMPROVE**
+Third-year IT student focused on backend development. Builds REST APIs with Node.js, Express.js and TypeScript, models relational data in PostgreSQL with Prisma, and secures endpoints with JWT, bcrypt, Zod and Helmet. Seeking a backend internship to contribute to real products, work in a team and grow through code review.
 
-<!-- Future projects will be added here. -->
+<img src="mono-divider.svg" width="100%" alt="" />
+
+## EDUCATION
+
+**Jambyl Innovative Higher College** — Taraz, Kazakhstan
+Information Technology · 3rd year, in progress
+
+<img src="mono-divider.svg" width="100%" alt="" />
+
+## TECHNICAL SKILLS
+
+- **Languages:** JavaScript, TypeScript, SQL
+- **Backend:** Node.js, Express.js, REST API
+- **Databases:** PostgreSQL, Prisma ORM
+- **Security:** JWT, bcrypt, Zod, Helmet
+- **Tools:** Docker, Docker Compose, Git, GitHub, VS Code
+
+<img src="mono-divider.svg" width="100%" alt="" />
+
+## PROJECTS
+
+**[register-login](https://github.com/bekasyldidarovich-cloud/register-login)** — Backend authentication API · *Node.js, Express 5, TypeScript, PostgreSQL, Prisma, Docker*
+
+- Built a REST API with user registration and login on Node.js, Express 5 and TypeScript
+- Secured user data with bcrypt password hashing and JWT-protected profile endpoint
+- Validated every request with Zod and added Helmet security headers
+- Modeled the database with PostgreSQL and Prisma, and containerized the project with Docker Compose
+
+<img src="mono-divider.svg" width="100%" alt="" />
+
+## LANGUAGES
+
+- **Kazakh** — Native
+- **Russian** — Fluent
+- **English** — Intermediate (B1)
+
+<img src="mono-divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+<sub>© BEKASYL DIDAROVICH · [bekasyldidarovich@gmail.com](mailto:bekasyldidarovich@gmail.com) · [@bekasylpanarbek](https://t.me/bekasylpanarbek)</sub>
+
+</div>
