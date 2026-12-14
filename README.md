@@ -1,33 +1,45 @@
-<div align="center">
+<img src="pro-hero.svg" width="100%" alt="Bekasyl Didarovich — Backend and Web Developer. Node.js, TypeScript, PostgreSQL. Available for internship. Taraz, Kazakhstan." />
 
-<img src="mono-hero.svg" width="100%" alt="Backend Developer — Bekasyl Didarovich, Taraz, Kazakhstan. Open to internship." />
+<p align="center">
+  <a href="mailto:bekasyldidarovich@gmail.com"><img src="https://img.shields.io/badge/Email-bekasyldidarovich@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/bekasylpanarbek"><img src="https://img.shields.io/badge/Telegram-@bekasylpanarbek-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://github.com/bekasyldidarovich-cloud?tab=repositories"><img src="https://img.shields.io/badge/GitHub-repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-[**EMAIL ↗**](mailto:bekasyldidarovich@gmail.com) &nbsp;·&nbsp; [**TELEGRAM ↗**](https://t.me/bekasylpanarbek) &nbsp;·&nbsp; [**GITHUB ↗**](https://github.com/bekasyldidarovich-cloud?tab=repositories)
+## About
 
-<a href="https://github.com/bekasyldidarovich-cloud/register-login"><img src="mono-featured.svg" width="100%" alt="Featured project: register-login, a Node.js, Express, TypeScript, PostgreSQL authentication API" /></a>
+Third-year **Information Technology** student at **Jambyl Innovative Higher College** (Taraz, Kazakhstan), focused on backend development. I build REST APIs with **Node.js, Express and TypeScript**, model relational data in **PostgreSQL with Prisma**, and care about the parts that make an API trustworthy: validation, authentication, rate limiting and clear error handling.
 
-</div>
+I'm looking for a **backend internship** where I can contribute to a real product, work in a team and grow through code review.
 
-## WHY AND HOW?
+<img src="pro-capabilities.svg" width="100%" alt="What I do: API design, data layer, security" />
 
-I'm passionate about backend work: the part of an app users never see but always rely on. I enjoy following a request from the login form to the SQL query to the container it runs in, and building it so that it is clear, secure and easy to maintain.
+## Featured project
 
-<div align="center"><img src="mono-stats.svg" width="100%" alt="90 plus repositories, 7 core technologies, 3rd year of study, 3 languages" /></div>
+### [register-login](https://github.com/bekasyldidarovich-cloud/register-login) · Backend authentication API
 
-## SUMMARY
+Registration, JWT login and a protected profile endpoint, built with **Express, TypeScript, Prisma and PostgreSQL**. The focus is security: nothing from the client is trusted before it is validated.
 
-Third-year IT student focused on backend development. Builds REST APIs with Node.js, Express.js and TypeScript, models relational data in PostgreSQL with Prisma, and secures endpoints with JWT, bcrypt, Zod and Helmet. Seeking a backend internship to contribute to real products, work in a team and grow through code review.
+<img src="pro-pipeline.svg" width="100%" alt="Request pipeline: Helmet, CORS, body limit, rate limit, Zod validation, JWT, Prisma, PostgreSQL" />
 
-<img src="mono-divider.svg" width="100%" alt="" />
+| Measure | Why | 
+|---|---|
+| **Zod validation** | Check type, format and length before touching the database |
+| **Rate limiting** | 100 requests / 15 min per API, 10 per `/login` and `/register`, against brute force |
+| **CORS whitelist** | The API is reachable from the browser only from allowed sites |
+| **Helmet** | Secure HTTP headers |
+| **Environment variables** | Secrets stay out of the code and are validated with Zod on startup |
+| **Body size limit** | `express.json({ limit: "10kb" })` |
+| **Consistent errors** | `{ "error": "...", "details": [...] }` with codes `400`, `401`, `409`, `429` |
+| **Safe JWT payload** | The token holds only `userId`, never the user object with the password hash |
 
-## EDUCATION
+`Node.js` `Express 5` `TypeScript` `PostgreSQL` `Prisma` `JWT` `bcrypt` `Zod` `Helmet` `Docker`
 
-**Jambyl Innovative Higher College** — Taraz, Kazakhstan
-Information Technology · 3rd year, in progress
+## Tech stack
 
-<img src="mono-divider.svg" width="100%" alt="" />
-
-## TECHNICAL SKILLS
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,postgres,prisma,docker,git,github,vscode&theme=dark" alt="JavaScript, TypeScript, Node.js, Express, PostgreSQL, Prisma, Docker, Git, GitHub, VS Code" />
+</p>
 
 - **Languages:** JavaScript, TypeScript, SQL
 - **Backend:** Node.js, Express.js, REST API
@@ -35,29 +47,9 @@ Information Technology · 3rd year, in progress
 - **Security:** JWT, bcrypt, Zod, Helmet
 - **Tools:** Docker, Docker Compose, Git, GitHub, VS Code
 
-<img src="mono-divider.svg" width="100%" alt="" />
+## Education and languages
 
-## PROJECTS
+- **Jambyl Innovative Higher College**, Taraz — Information Technology, 3rd year (in progress)
+- **Languages:** Kazakh (native), Russian (fluent), English (B1)
 
-**[register-login](https://github.com/bekasyldidarovich-cloud/register-login)** — Backend authentication API · *Node.js, Express 5, TypeScript, PostgreSQL, Prisma, Docker*
-
-- Built a REST API with user registration and login on Node.js, Express 5 and TypeScript
-- Secured user data with bcrypt password hashing and JWT-protected profile endpoint
-- Validated every request with Zod and added Helmet security headers
-- Modeled the database with PostgreSQL and Prisma, and containerized the project with Docker Compose
-
-<img src="mono-divider.svg" width="100%" alt="" />
-
-## LANGUAGES
-
-- **Kazakh** — Native
-- **Russian** — Fluent
-- **English** — Intermediate (B1)
-
-<img src="mono-divider.svg" width="100%" alt="" />
-
-<div align="center">
-
-<sub>© BEKASYL DIDAROVICH · [bekasyldidarovich@gmail.com](mailto:bekasyldidarovich@gmail.com) · [@bekasylpanarbek](https://t.me/bekasylpanarbek)</sub>
-
-</div>
+<a href="mailto:bekasyldidarovich@gmail.com"><img src="pro-cta.svg" width="100%" alt="Looking for a backend internship. Contact me." /></a>
